@@ -673,10 +673,10 @@ Description: 拨动静音开关时不再弹出屏幕顶部的「静音/响铃」
 Depiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.nomutebanner.html
 SileoDepiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.nomutebanner.json
 Filename: debs/com.wacljcr.nomutebanner_1.0.1.deb
-Size: 16732
-MD5sum: a59d076ff4b612d0d74304a809361a85
-SHA1: 4f472e26ba2a85fb773d23b236ba51b7ec9c521a
-SHA256: 89af0516def5bd8d7d3d64eb43c407b2a9856f46f10da045441d51446883ae60
+Size: 295846
+MD5sum: 804e33b2f13e26f9fcb0db13cd9f6681
+SHA1: 93fcc2d80e785852d393178ce5a0f5c5e8845246
+SHA256: 85d991f4ac5f3e4a77d71ebf739f5e401ef65eb71a26868fa064838bd317ae55
 
 Package: com.wacljcr.qqmixtxtimg
 Name: QQ图文同发
@@ -791,18 +791,17 @@ Section: Tweaks
 Author: wacljcr
 Maintainer: wacljcr
 Depends: firmware (>= 14.0), mobilesubstrate | ellekit, preferenceloader
-Description: 本插件仅适配Relaxin越狱， iOS系统版本16.6。多巴胺用户谨慎安装，不生效请卸载。感谢配合。
- 让移动端 QQ 像电脑端一样把「图片 + 文字」合并成一条消息发送。
+Description: 让移动端 QQ 像电脑端一样把「图片 + 文字」合并成一条消息发送。
  在聊天发送流程里，把已选图片与输入框文字合并进同一条消息（text element + image element），
  不再需要先把图发完再补文字。支持 iOS 14+ rootless 越狱（Dopamine / Relaxin / RootHide）。
  设置入口：设置 → QQ图文同发。
 Depiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.qqmixtxtimg.html
 SileoDepiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.qqmixtxtimg.json
 Filename: debs/com.wacljcr.qqmixtxtimg_1.2_iphoneos-arm64.deb
-Size: 54346
-MD5sum: 371b509e77bec473848aaca30d5d2863
-SHA1: ddb0870485a87f3079379f2672efc7d2ad868fc2
-SHA256: 0342d4dce339bca56e0e52726c90d1f8e32c6fcc5be9b9151a99b612ffd420e5
+Size: 329562
+MD5sum: d32f50bb8016b484b9baaca386dc1cd6
+SHA1: 7db5116f4bf531f247e32a280256ea9355ca13e6
+SHA256: ebf4e10c714c87913c2457f6525acf9e0f443f083f80b17e5942b4897274cda8
 
 Package: com.wacljcr.restartcc
 Name: 重启/注销
