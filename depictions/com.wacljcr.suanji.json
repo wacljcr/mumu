@@ -1,0 +1,66 @@
+{
+ "class": "DepictionTabView",
+ "minVersion": "0.4",
+ "tintColor": "#E8483F",
+ "tabs": [
+  {
+   "class": "DepictionStackView",
+   "tabname": "详情",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "## 算迹计算器\n\n为 iPhone 系统计算器增加科学计算、图形计算和历史记录。"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "### 科学计算\n\n- 支持三角函数等常用科学计算\n- 支持连续加、减、乘、除运算"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "### 图形计算\n\n- 支持矩形、L 形、自定义异形、圆形、三角形、梯形和正多边形等\n- 可计算面积、周长及适用的体积项目\n- 异形输入按边长配置，提供图形预览辅助核对"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "### 历史记录\n\n- 显示历史计算记录\n- 可重新打开图形计算记录继续查看或调整"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "### 兼容说明\n\n- 注入 iOS 系统计算器 `com.apple.calculator`\n- 面向 iOS 16 及以上的 rootless 越狱环境\n- 包含 arm64 与 arm64e 双架构\n- 与旧包 `local.suanji.calculator` 声明替代关系，升级后由新包接管\n- 该版本不含工程坐标或水准测量功能"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "版本信息"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 当前版本：**1.0.0**\n- 更新日期：2026-12-27\n- 开发者：SuanJi"
+    }
+   ]
+  },
+  {
+   "class": "DepictionStackView",
+   "tabname": "更新记录",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "### 1.0.0 · 2026-12-27\n\n算迹计算器简化版首发。\n\n- **科学计算** — 支持科学函数与连续四则运算\n- **图形计算** — 提供常见规则与异形面积、周长及体积计算\n- **历史记录** — 保留计算记录，可重新打开图形计算项目\n- 不包含坐标计算和水准测量入口"
+    }
+   ]
+  }
+ ]
+}
