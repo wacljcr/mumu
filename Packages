@@ -902,7 +902,7 @@ Section: Tweaks
 Author: wacljcr
 Maintainer: wacljcr
 Depends: mobilesubstrate, firmware(>=14.0), preferenceloader
-Description: 超级截图支持局部与全屏截图、长截图、录屏、拼接、标注打码、图片文字识别、翻译、保存、复制和分享。本版增加工具栏皮肤、透明度设置与排版预览。面向 Relaxin 越狱的 iOS 15.7.1 和 16.6.1，其他系统与越狱环境尚未验证。
+Description: 超级截图支持局部与全屏截图、长截图、录屏、拼接、标注打码、图片文字识别、翻译、保存、复制和分享。8.0.74 支持分别选择 OCR 与翻译大模型，可配置兼容中转站的 API 地址、Key 和模型名，并提供视觉 OCR 与翻译一键测试。面向 Relaxin 越狱的 iOS 15.7.1 和 16.6.1，其他系统与越狱环境尚未验证。
 Icon: https://wacljcr.github.io/mumu/icons/com.wacljcr.superscreenshot.png
 Depiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.superscreenshot.html
 SileoDepiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.superscreenshot.json
@@ -920,7 +920,7 @@ Section: Tweaks
 Author: wacljcr
 Maintainer: wacljcr
 Depends: mobilesubstrate, firmware(>=14.0), preferenceloader
-Description: 超级截图支持局部与全屏截图、长截图、录屏、拼接、标注打码、图片文字识别、翻译、保存、复制和分享。本版增加工具栏皮肤、透明度设置与排版预览。面向 Relaxin 越狱的 iOS 15.7.1 和 16.6.1，其他系统与越狱环境尚未验证。
+Description: 超级截图支持局部与全屏截图、长截图、录屏、拼接、标注打码、图片文字识别、翻译、保存、复制和分享。8.0.74 支持分别选择 OCR 与翻译大模型，可配置兼容中转站的 API 地址、Key 和模型名，并提供视觉 OCR 与翻译一键测试。面向 Relaxin 越狱的 iOS 15.7.1 和 16.6.1，其他系统与越狱环境尚未验证。
 Icon: https://wacljcr.github.io/mumu/icons/com.wacljcr.superscreenshot.png
 Depiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.superscreenshot.html
 SileoDepiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.superscreenshot.json
@@ -938,7 +938,7 @@ Section: Tweaks
 Author: wacljcr
 Maintainer: wacljcr
 Depends: mobilesubstrate, firmware(>=14.0), preferenceloader
-Description: 超级截图支持局部与全屏截图、长截图、录屏、拼接、标注打码、图片文字识别、翻译、保存、复制和分享。本版增加工具栏皮肤、透明度设置与排版预览。面向 Relaxin 越狱的 iOS 15.7.1 和 16.6.1，其他系统与越狱环境尚未验证。
+Description: 超级截图支持局部与全屏截图、长截图、录屏、拼接、标注打码、图片文字识别、翻译、保存、复制和分享。8.0.74 支持分别选择 OCR 与翻译大模型，可配置兼容中转站的 API 地址、Key 和模型名，并提供视觉 OCR 与翻译一键测试。面向 Relaxin 越狱的 iOS 15.7.1 和 16.6.1，其他系统与越狱环境尚未验证。
 Icon: https://wacljcr.github.io/mumu/icons/com.wacljcr.superscreenshot.png
 Depiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.superscreenshot.html
 SileoDepiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.superscreenshot.json
@@ -956,7 +956,7 @@ Section: Tweaks
 Author: wacljcr
 Maintainer: wacljcr
 Depends: mobilesubstrate, firmware(>=14.0), preferenceloader
-Description: 超级截图支持局部与全屏截图、长截图、录屏、拼接、标注打码、图片文字识别、翻译、保存、复制和分享。本版增加工具栏皮肤、透明度设置与排版预览。面向 Relaxin 越狱的 iOS 15.7.1 和 16.6.1，其他系统与越狱环境尚未验证。
+Description: 超级截图支持局部与全屏截图、长截图、录屏、拼接、标注打码、图片文字识别、翻译、保存、复制和分享。8.0.74 支持分别选择 OCR 与翻译大模型，可配置兼容中转站的 API 地址、Key 和模型名，并提供视觉 OCR 与翻译一键测试。面向 Relaxin 越狱的 iOS 15.7.1 和 16.6.1，其他系统与越狱环境尚未验证。
 Icon: https://wacljcr.github.io/mumu/icons/com.wacljcr.superscreenshot.png
 Depiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.superscreenshot.html
 SileoDepiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.superscreenshot.json
@@ -974,7 +974,7 @@ Section: Tweaks
 Author: wacljcr
 Maintainer: wacljcr
 Depends: mobilesubstrate, firmware(>=14.0), preferenceloader
-Description: 超级截图支持局部与全屏截图、长截图、录屏、拼接、标注打码、图片文字识别、翻译、保存、复制和分享。本版增加工具栏皮肤、透明度设置与排版预览。面向 Relaxin 越狱的 iOS 15.7.1 和 16.6.1，其他系统与越狱环境尚未验证。
+Description: 超级截图支持局部与全屏截图、长截图、录屏、拼接、标注打码、图片文字识别、翻译、保存、复制和分享。8.0.74 支持分别选择 OCR 与翻译大模型，可配置兼容中转站的 API 地址、Key 和模型名，并提供视觉 OCR 与翻译一键测试。面向 Relaxin 越狱的 iOS 15.7.1 和 16.6.1，其他系统与越狱环境尚未验证。
 Icon: https://wacljcr.github.io/mumu/icons/com.wacljcr.superscreenshot.png
 Depiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.superscreenshot.html
 SileoDepiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.superscreenshot.json
@@ -992,7 +992,7 @@ Section: Tweaks
 Author: wacljcr
 Maintainer: wacljcr
 Depends: mobilesubstrate, firmware(>=14.0), preferenceloader
-Description: 超级截图支持局部与全屏截图、长截图、录屏、拼接、标注打码、图片文字识别、翻译、保存、复制和分享。本版增加工具栏皮肤、透明度设置与排版预览。面向 Relaxin 越狱的 iOS 15.7.1 和 16.6.1，其他系统与越狱环境尚未验证。
+Description: 超级截图支持局部与全屏截图、长截图、录屏、拼接、标注打码、图片文字识别、翻译、保存、复制和分享。8.0.74 支持分别选择 OCR 与翻译大模型，可配置兼容中转站的 API 地址、Key 和模型名，并提供视觉 OCR 与翻译一键测试。面向 Relaxin 越狱的 iOS 15.7.1 和 16.6.1，其他系统与越狱环境尚未验证。
 Icon: https://wacljcr.github.io/mumu/icons/com.wacljcr.superscreenshot.png
 Depiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.superscreenshot.html
 SileoDepiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.superscreenshot.json
@@ -1010,7 +1010,7 @@ Section: Tweaks
 Author: wacljcr
 Maintainer: wacljcr
 Depends: mobilesubstrate, firmware(>=14.0), preferenceloader
-Description: 超级截图支持局部与全屏截图、长截图、录屏、拼接、标注打码、图片文字识别、翻译、保存、复制和分享。本版增加工具栏皮肤、透明度设置与排版预览。面向 Relaxin 越狱的 iOS 15.7.1 和 16.6.1，其他系统与越狱环境尚未验证。
+Description: 超级截图支持局部与全屏截图、长截图、录屏、拼接、标注打码、图片文字识别、翻译、保存、复制和分享。8.0.74 支持分别选择 OCR 与翻译大模型，可配置兼容中转站的 API 地址、Key 和模型名，并提供视觉 OCR 与翻译一键测试。面向 Relaxin 越狱的 iOS 15.7.1 和 16.6.1，其他系统与越狱环境尚未验证。
 Icon: https://wacljcr.github.io/mumu/icons/com.wacljcr.superscreenshot.png
 Depiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.superscreenshot.html
 SileoDepiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.superscreenshot.json
@@ -1028,7 +1028,7 @@ Section: Tweaks
 Author: wacljcr
 Maintainer: wacljcr
 Depends: mobilesubstrate, firmware(>=14.0), preferenceloader
-Description: 超级截图支持局部与全屏截图、长截图、录屏、拼接、标注打码、图片文字识别、翻译、保存、复制和分享。本版增加工具栏皮肤、透明度设置与排版预览。面向 Relaxin 越狱的 iOS 15.7.1 和 16.6.1，其他系统与越狱环境尚未验证。
+Description: 超级截图支持局部与全屏截图、长截图、录屏、拼接、标注打码、图片文字识别、翻译、保存、复制和分享。8.0.74 支持分别选择 OCR 与翻译大模型，可配置兼容中转站的 API 地址、Key 和模型名，并提供视觉 OCR 与翻译一键测试。面向 Relaxin 越狱的 iOS 15.7.1 和 16.6.1，其他系统与越狱环境尚未验证。
 Icon: https://wacljcr.github.io/mumu/icons/com.wacljcr.superscreenshot.png
 Depiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.superscreenshot.html
 SileoDepiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.superscreenshot.json
@@ -1046,7 +1046,7 @@ Section: Tweaks
 Author: wacljcr
 Maintainer: wacljcr
 Depends: ellekit | mobilesubstrate, firmware (>= 14.5), preferenceloader
-Description: 超级截图支持局部与全屏截图、长截图、录屏、拼接、标注打码、图片文字识别、翻译、保存、复制和分享。本版增加工具栏皮肤、透明度设置与排版预览。面向 Relaxin 越狱的 iOS 15.7.1 和 16.6.1，其他系统与越狱环境尚未验证。
+Description: 超级截图支持局部与全屏截图、长截图、录屏、拼接、标注打码、图片文字识别、翻译、保存、复制和分享。8.0.74 支持分别选择 OCR 与翻译大模型，可配置兼容中转站的 API 地址、Key 和模型名，并提供视觉 OCR 与翻译一键测试。面向 Relaxin 越狱的 iOS 15.7.1 和 16.6.1，其他系统与越狱环境尚未验证。
 Icon: https://wacljcr.github.io/mumu/icons/com.wacljcr.superscreenshot.png
 Depiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.superscreenshot.html
 SileoDepiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.superscreenshot.json
@@ -1055,6 +1055,24 @@ Size: 828274
 MD5sum: 8e9816fa40dd8b05cd8ce7b85315d71b
 SHA1: a747fb711ec73166a152886ffccbebf5e47359dc
 SHA256: 21a9d55aa438237dff45d25876fb7f66561f662aa1d98da6ed69e84ca1a00e12
+
+Package: com.wacljcr.superscreenshot
+Name: 超级截图
+Version: 8.0.74
+Architecture: iphoneos-arm64
+Section: Tweaks
+Author: wacljcr
+Maintainer: wacljcr
+Depends: ellekit | mobilesubstrate, firmware (>= 14.5), preferenceloader
+Description: 超级截图支持局部与全屏截图、长截图、录屏、拼接、标注打码、图片文字识别、翻译、保存、复制和分享。8.0.74 支持分别选择 OCR 与翻译大模型，可配置兼容中转站的 API 地址、Key 和模型名，并提供视觉 OCR 与翻译一键测试。面向 Relaxin 越狱的 iOS 15.7.1 和 16.6.1，其他系统与越狱环境尚未验证。
+Icon: https://wacljcr.github.io/mumu/icons/com.wacljcr.superscreenshot.png
+Depiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.superscreenshot.html
+SileoDepiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.superscreenshot.json
+Filename: debs/com.wacljcr.superscreenshot_8.0.74_iphoneos-arm64.deb
+Size: 836924
+MD5sum: b31bf41f8cf81e582ce4ef141975f114
+SHA1: ef8ae7c2f28872bb84ff5d2499e154499d09b3c6
+SHA256: 6552d163af24789d9e89146c9d34f36f1839f9ed205be4029c13251650a028c9
 
 Package: com.wacljcr.sysstathud
 Name: 系统状态悬浮窗
