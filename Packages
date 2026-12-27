@@ -1496,6 +1496,26 @@ MD5sum: ee24fd5b6ad1c3f9bbf81b7cf7aaa5bc
 SHA1: 24f2cc67f14e5421062194b9a87cc29e64f05003
 SHA256: 507fda2b443acbd9472304d4c51ae04dcda7426a1d49544ef371ff863fd45aa4
 
+Package: wacljcr.desktoporganizer
+Name: 桌面整理
+Version: 3.3.0
+Architecture: iphoneos-arm64
+Section: Tweaks
+Author: wacljcr
+Maintainer: wacljcr
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Conflicts: com.wacljcr.desktoporganizer
+Description: 桌面整理：按用途或字母整理主屏 App，新增空白页清理。
+ iOS 15–16 rootless 本地测试版。真机分页与性能尚未验证。
+Icon: https://wacljcr.github.io/mumu/icons/wacljcr.desktoporganizer.png
+Depiction: https://wacljcr.github.io/mumu/depictions/wacljcr.desktoporganizer.html
+SileoDepiction: https://wacljcr.github.io/mumu/depictions/wacljcr.desktoporganizer.json
+Filename: debs/wacljcr.desktoporganizer_3.3.0.deb
+Size: 262288
+MD5sum: b4eb3c5a72e530f2257dfc1c225217ed
+SHA1: 03328c148160a7c935e151c37151bc78ed0b4750
+SHA256: 7d6725916f241d72b82f637808e176331074315d2c02d9945eb3af0dcfca4962
+
 Package: wacljcr.keepalive
 Name: 常驻后台
 Version: 1.0.5
