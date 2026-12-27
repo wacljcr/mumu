@@ -70,9 +70,9 @@ AUTHOR_ALIASES = ('yzdmm', 'yzdmm2024')
 # longer apply to the advertised package version.
 DESCRIPTION_OVERRIDE = {
     'com.wacljcr.superscreenshot': (
-        '超级截图支持局部与全屏截图、长截图、录屏、拼接、标注打码、图片文字识别、翻译、保存、复制和分享。'
-        '8.0.74 支持分别选择 OCR 与翻译大模型，可配置兼容中转站的 API 地址、Key 和模型名，并提供视觉 OCR 与翻译一键测试。'
-        '面向 Relaxin 越狱的 iOS 15.7.1 和 16.6.1，其他系统与越狱环境尚未验证。'
+        '超级截图支持截图、长截图、拼接、标注、录屏、图片文字识别与翻译。'
+        '8.0.75 支持 OCR 与翻译分别选择模型并一键测试，兼容 OpenAI 格式中转站；OCR 模型需支持图片输入。'
+        '提供多款工具栏皮肤与排版选项。最低系统版本 iOS 14.5；本版真机和真实服务验收尚未完成。'
     ),
 }
 
