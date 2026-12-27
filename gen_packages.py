@@ -65,6 +65,17 @@ SECTION_OVERRIDE = {
 AUTHOR_NAME = 'wacljcr'
 AUTHOR_ALIASES = ('yzdmm', 'yzdmm2024')
 
+# Keep the public source description aligned with the current release. Historical
+# binary control fields can contain feature and compatibility claims that no
+# longer apply to the advertised package version.
+DESCRIPTION_OVERRIDE = {
+    'com.wacljcr.superscreenshot': (
+        '超级截图支持局部与全屏截图、长截图、录屏、拼接、标注打码、图片文字识别、翻译、保存、复制和分享。'
+        '本版增加工具栏皮肤、透明度设置与排版预览。面向 Relaxin 越狱的 iOS 15.7.1 和 16.6.1，'
+        '其他系统与越狱环境尚未验证。'
+    ),
+}
+
 
 def normalize_author(info):
     for key in ('Author', 'Maintainer'):
@@ -239,6 +250,8 @@ def get_deb_info(deb_path):
     if info.get('Package') in SECTION_OVERRIDE:
         info['Section'] = SECTION_OVERRIDE[info['Package']]
     normalize_author(info)
+    if info.get('Package') in DESCRIPTION_OVERRIDE:
+        info['Description'] = DESCRIPTION_OVERRIDE[info['Package']]
     inject_icon(info)
     inject_depiction(info)
     return data, info

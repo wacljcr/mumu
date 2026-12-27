@@ -216,6 +216,17 @@ def build_html(name, version, desc, meta_md, changelog_md):
 
     def inline(t):
         t = esc(t)
+        def image(match):
+            alt = html.escape(match.group(1), quote=True)
+            src = html.escape(match.group(2), quote=True)
+            return f'<img class="depiction-image" src="{src}" alt="{alt}" loading="lazy">'
+        def link(match):
+            label = match.group(1)
+            href = html.escape(match.group(2), quote=True)
+            return f'<a href="{href}">{label}</a>'
+        # Image syntax must run first because it contains the link syntax shape.
+        t = re.sub(r'!\[([^\]]*)\]\((https://[^\s)]+)\)', image, t)
+        t = re.sub(r'\[([^\]]+)\]\((https://[^\s)]+)\)', link, t)
         t = re.sub(r'`([^`]+)`', r'<code>\1</code>', t)
         t = re.sub(r'\*\*([^*]+)\*\*', r'<b>\1</b>', t)
         return t
@@ -236,6 +247,9 @@ def build_html(name, version, desc, meta_md, changelog_md):
   li {{ margin:4px 0; }}
   code {{ font-family:ui-monospace,Menlo,monospace; font-size:13px;
           background:rgba(120,120,128,.16); padding:1px 5px; border-radius:4px; }}
+  a {{ color:{TINT}; }}
+  img.depiction-image {{ display:block; width:100%; height:auto; max-width:720px;
+          margin:12px 0; border-radius:14px; }}
   hr {{ border:0; border-top:1px solid rgba(120,120,128,.25); margin:18px 0; }}
   .sub {{ color:#8e8e93; font-size:13px; }}
   @media (prefers-color-scheme: dark) {{
