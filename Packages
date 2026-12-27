@@ -962,6 +962,26 @@ MD5sum: dc7767560202bfe47729635ea493d23a
 SHA1: cf2820920a13e97340e482975312431acf9c066b
 SHA256: d6b7b966f677388dd10fcbe891c8f1814dd9a8f9fd15ea1465aa26eae2cde9fc
 
+Package: com.wacljcr.suanji
+Name: 算迹计算器
+Version: 1.1.0-8
+Architecture: iphoneos-arm64
+Section: Tweaks
+Author: SuanJi
+Maintainer: SuanJi
+Depends: firmware (>= 16.0), ellekit | mobilesubstrate
+Conflicts: local.suanji.calculator
+Replaces: local.suanji.calculator
+Description: 新增手绘轮廓、逐边校正与平面图照片标定描边；科学计算、图形面积体积计算与历史记录，支持连续运算、三角函数、矩形、L 形、自定义异形、圆形、三角形、梯形和正多边形.
+ Scientific calculator with calculation history and geometry area or volume tools.
+Depiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.suanji.html
+SileoDepiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.suanji.json
+Filename: debs/com.wacljcr.suanji_1.1.0-8.deb
+Size: 649504
+MD5sum: 6eeb1794ff130d6086686c7b5e044d4c
+SHA1: 946324e59e71f622797e305b7d047a319a197bc0
+SHA256: 212e71560966dd9bf007994235a2282d1d457ae69667c65de4ab6403d0325dee
+
 Package: com.wacljcr.superscreenshot
 Name: 超级截图
 Version: 8.0.19
