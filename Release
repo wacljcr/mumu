@@ -6,17 +6,17 @@ Version: 1.0
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: 我爱吃辣椒炒肉（越狱插件）
-Date: Tue, 29 Dec 2026 13:14:38 GMT
+Date: Tue, 29 Dec 2026 13:15:45 GMT
 
 MD5Sum:
  25641d8aab7d3f6ad428f86bdd964f19 124861 Packages
- 128cf9db832c9059504dc5242b174f60 26259 Packages.gz
+ 748f4de685b542214ec6586da49f9a42 26259 Packages.gz
  5438d2ef2d966af89b756fb4ad17b7c5 24117 Packages.bz2
 SHA1:
  e9c528e8098d075a0df09639952600ff6f52cd70 124861 Packages
- 4f4435d908ce99dc1e28ac11b2b6ab26f24a81ce 26259 Packages.gz
+ 58a4d56c43a3dd1fc5c7923dac6bca6640334e5e 26259 Packages.gz
  573c3ef41505754e9236952a9ebccbb48de7ee6b 24117 Packages.bz2
 SHA256:
  1fa3c6a99896b588433b7c1838e2a303e0243b19e23b6d154b28fed2319a8099 124861 Packages
- f459f520e4aedc24b23b7d3dbd8cc92cc9490da4c7590940fe76ecbdb4ed7dbe 26259 Packages.gz
+ 040f2013835f4c43c2dadc48804aa16b59c62b17fc9dbf06d9cda1d2148f0167 26259 Packages.gz
  fcee653bf14a2df7e86d83e361e2451e62f2fef1ec8888caaac653ff45108843 24117 Packages.bz2
