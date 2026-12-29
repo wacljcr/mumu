@@ -587,6 +587,31 @@ MD5sum: c0b8fb5d825575fbc9c6bdc524da2c97
 SHA1: 083c5927809d9cf5a4da3d63301d0c19e7d89c37
 SHA256: 1eba4f0faafe533cca3e5010a68867d5c29455a8bf256ad458785e127f77a6b4
 
+Package: com.wacljcr.imagebridge
+Name: 随手发图
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Section: Tweaks
+Author: wacljcr
+Maintainer: wacljcr
+Depends: firmware (>= 16.0)
+Conflicts: local.imagebridge
+Firmware: >= 16.0
+Replaces: local.imagebridge
+Provides: local.imagebridge
+Description: 在键盘旁快速选图，支持闲鱼聊天发送截图和剪贴板图片。
+ 闲鱼直接发送适配 7.28.50（58882846），其他 App 提供通用粘贴与分享入口。
+ 适用于 iOS 16 的 RootHide 越狱环境，已验证 iOS 16.6 Relaxin 的闲鱼发送。
+Tag: purpose::extension
+Icon: https://wacljcr.github.io/mumu/icons/com.wacljcr.imagebridge.png
+Depiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.imagebridge.html
+SileoDepiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.imagebridge.json
+Filename: debs/com.wacljcr.imagebridge_0.0.1.deb
+Size: 55304
+MD5sum: 21e25d9ef89c71aabb1ef21074ab1bd2
+SHA1: 5646c42e6cd0931f9cd152fb674a5d3835695cb0
+SHA256: 97a0acfa39a89f12aee75e243c476ef15d36d861cb3b363a93389ee9b1177dbc
+
 Package: com.wacljcr.keyboardstatus
 Name: 键盘下方状态
 Version: 1.4.44
