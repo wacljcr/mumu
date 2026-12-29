@@ -58,8 +58,8 @@ def load_downloads():
 
 
 def ver_key(v):
-    """2.3.9 < 2.3.50 这类比较：把版本里的数字段抽出来当元组比。"""
-    v = v.split('-')[0].split('+')[0]
+    """比较数字版本及修订号，例如 2.3.9 < 2.3.50、1.1.0-8 < 1.1.0-10。"""
+    v = v.split('+')[0]
     parts = [int(x) for x in re.findall(r'\d+', v)]
     return tuple(parts) if parts else (0,)
 

@@ -1009,6 +1009,26 @@ SHA256: d6b7b966f677388dd10fcbe891c8f1814dd9a8f9fd15ea1465aa26eae2cde9fc
 
 Package: com.wacljcr.suanji
 Name: 算迹计算器
+Version: 1.1.0-10
+Architecture: iphoneos-arm64
+Section: Tweaks
+Author: SuanJi
+Maintainer: SuanJi
+Depends: firmware (>= 16.0), ellekit | mobilesubstrate
+Conflicts: local.suanji.calculator
+Replaces: local.suanji.calculator
+Description: 新增全屏画图、横竖屏自适应工具栏、专注模式与长按填写边长；科学计算、图形面积体积计算与历史记录，支持连续运算、三角函数、矩形、L 形、自定义异形、圆形、三角形、梯形和正多边形.
+ Scientific calculator with calculation history and geometry area or volume tools.
+Depiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.suanji.html
+SileoDepiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.suanji.json
+Filename: debs/com.wacljcr.suanji_1.1.0-10.deb
+Size: 684016
+MD5sum: 3c61b7abadb2c68ee23c5327b1c46382
+SHA1: 5604d3ec189531a173d20b4b008f2ce33c68d978
+SHA256: 5a6fabc162694d4743beecd19393c1dac546702532399954ffc736d4af79d123
+
+Package: com.wacljcr.suanji
+Name: 算迹计算器
 Version: 1.1.0-8
 Architecture: iphoneos-arm64
 Section: Tweaks
