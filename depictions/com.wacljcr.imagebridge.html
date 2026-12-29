@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>随手发图</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 15px/1.65 -apple-system,"PingFang SC",sans-serif; margin:0; padding:16px 18px 40px;
+         background:#fff; color:#1c1c1e; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  h2 { font-size:17px; margin:22px 0 8px; }
+  h3 { font-size:15px; margin:18px 0 6px; color:#E8483F; }
+  p { margin:6px 0; }
+  ul { margin:6px 0 6px 18px; padding:0; }
+  li { margin:4px 0; }
+  code { font-family:ui-monospace,Menlo,monospace; font-size:13px;
+          background:rgba(120,120,128,.16); padding:1px 5px; border-radius:4px; }
+  a { color:#E8483F; }
+  img.depiction-image { display:block; width:100%; height:auto; max-width:720px;
+          margin:12px 0; border-radius:14px; }
+  hr { border:0; border-top:1px solid rgba(120,120,128,.25); margin:18px 0; }
+  .sub { color:#8e8e93; font-size:13px; }
+  @media (prefers-color-scheme: dark) {
+    body { background:#000; color:#f2f2f7; }
+    code { background:rgba(120,120,128,.32); }
+  }
+</style></head><body>
+<h1>随手发图</h1>
+<div class="sub">v0.0.1</div>
+<h2>截图之后，随手发图</h2>
+<p>在键盘旁提供一个小巧的“图”按钮，把截图或剪贴板图片送入当前聊天，重点适配闲鱼。</p>
+<hr>
+<h3>怎么使用</h3>
+<ul><li>点聊天输入框，键盘开始弹出时显示“图”按钮。</li><li>点“图”展开工具栏；已有剪贴板图片时点“发送图片”，也可以点“选图”从相册选择单张图片。</li><li>确认预览后点“发送”，等待上传完成，再查看聊天里的图片和发送状态。</li></ul>
+<hr>
+<h3>闲鱼发图</h3>
+<ul><li>使用闲鱼自身的图片上传流程，上传成功后才提交到当前聊天。</li><li>上传中可点“取消发送”；切入后台也会取消后续消息提交，已开始的上传可能继续完成。</li><li>上传后若聊天页面或会话已经变化，会停止提交。</li><li>出错时可复制诊断，方便定位兼容问题。</li></ul>
+<hr>
+<h3>小巧，不打扰打字</h3>
+<ul><li>按钮可拖动，点按展开，长按隐藏到本次键盘收起。</li><li>不主动抢输入焦点；密码输入框不显示。</li><li>只有小按钮时不检查剪贴板，展开或读取图片时才刷新。</li></ul>
+<hr>
+<h3>兼容与说明</h3>
+<ul><li>面向 RootHide 越狱环境；已验证 iPhone 12 Pro、iOS 16.6、Relaxin 上的闲鱼图片发送。</li><li>闲鱼直接发送仅适配 7.28.50（58882846），其他版本暂未适配。</li><li>其他 App 使用通用粘贴或分享入口，实际能力取决于 App 自身，不支持所有 App 统一直接发送。</li><li>仅处理单张静态图片；微信输入法内部图片需先进入系统剪贴板，或保存到相册后选取。</li><li>不自动扫描相册，不在后台监控截图，不自动发送；选图或复制诊断会替换系统剪贴板。</li><li>发送结果以闲鱼聊天页面为准，不提供送达回执或自动重试。</li></ul>
+<hr>
+<h3>安装与反馈</h3>
+<p>正式包会替换之前的 ImageBridge 图贴测试包。安装后彻底关闭并重开闲鱼；注入管理器中需允许闲鱼加载 ImageBridge。若有异常，可关闭该插件注入后重开 App，或在软件包管理器中卸载“随手发图”。</p>
+<hr>
+<ul><li>当前版本：<b>0.0.1</b></li><li>更新日期：2026-12-30</li><li>支持系统：iOS 16.0 及以上</li><li>开发者：wacljcr</li></ul>
+<hr>
+<h2>更新记录</h2>
+<h3>0.0.1 · 2026-12-30</h3>
+<p><b>随手发图首次上架，重点适配闲鱼聊天发图。</b></p>
+<ul><li><b>截图快速发送</b> — 从系统剪贴板读取图片，或从相册选择单张图片，确认预览后发送到当前闲鱼聊天。</li><li><b>上传过程可见</b> — 上传中显示提示，可取消后续发送；失败会提示并提供复制诊断入口。</li><li><b>按钮及时出现</b> — 键盘开始弹出时显示“图”按钮，支持拖动、展开和长按隐藏。</li><li><b>保持正常输入</b> — 浮层不抢输入焦点，输入区域保留触摸操作；密码框不显示。</li><li><b>适配范围</b> — 闲鱼直接发送适配 7.28.50（58882846），iOS 16.6 Relaxin RootHide 的发送已由用户验证；其他 App 提供通用粘贴或分享入口。</li><li><b>测试包迁移</b> — 正式包安装时替换之前的 ImageBridge 图贴测试包。安装后彻底关闭并重开目标 App。</li></ul>
+</body></html>
