@@ -402,6 +402,52 @@ MD5sum: d9347f4e3e68b38c62d6de8b385af8da
 SHA1: f5c9cec0c525a1dbb170a8fac3125f179f673b97
 SHA256: 504a8802f758ecf9dc4dddf2aaddee3da70cc29cf8c2aa1b1f613efaf2bcc60e
 
+Package: com.ntm.notifymanager
+Name: 通知管理
+Version: 2.3.60
+Architecture: iphoneos-arm64
+Section: Tweaks
+Author: wacljcr
+Maintainer: wacljcr
+Depends: ellekit | mobilesubstrate (>= 0.9.5000), preferenceloader
+Firmware: >= 15.0
+Description: 通知管理 - 按 App 管理通知与网络，同步系统「蜂窝网络」设置
+ SpringBoard 通知管理与 App 进程级网络控制：事件驱动，无周期轮询，
+ 不额外常驻后台服务；联网效果可在网络诊断页核对。
+ .
+ 【通知管理】按「用户应用 / 巨魔应用 / 系统应用」列出手机上所有真实 App
+ （自动过滤隐藏的系统辅助服务，无图标的系统组件不显示），逐个 App 控制：
+ - 总开关：关闭后该 App 的通知不再显示
+ - 分项开关：锁定屏幕 / 通知中心 / 横幅 / 声音 / 标记，各自独立
+ - 隐藏预览：只显示 App 名称，不显示具体内容
+ - 仅隐藏角标：保留通知，只去掉数字角标
+ - 关键词过滤：命中关键词的通知自动丢弃
+ .
+ 【网络管理】与「设置 - 蜂窝网络 - 某 App 的蜂窝数据」同源：
+ - 每个 App 可选：Wi-Fi + 蜂窝 / 仅 Wi-Fi / 仅蜂窝 / 断网
+ - 后台断网：尝试终止本 App 进程的远端 socket，并拒绝后续连接/发送；回前台恢复放行
+ - 新装 App 保留系统授权，避免未授权时弹窗被吞导致无法联网
+ - 网络诊断：系统 Wi-Fi/蜂窝权限、进程可用路径、规则命中、连接终止结果及策略历史
+ - 系统策略与弹窗处理独立记录；未确认生效时明确显示
+ - 进程拦截不覆盖 WebKit 网络进程或系统代发的后台会话
+ .
+ 【其他】
+ - 常用控制全部直接显示；批量控制、搜索、单应用重置、配置导入导出
+ - 外观自适应：面板自动跟随系统深色/浅色模式实时切换
+ - 自动授权通知权限：抹除或还原设置后，打开 App 不再弹「想给您发送通知」
+ - 面板内置诊断日志，可查看弹窗拦截的命中情况
+ .
+ 本包为 iOS 15 及以上 rootless 双架构版（arm64、arm64e）；本轮面向 iOS 16.6，仍需真机验收。
+ 有问题请在「设置 - 通知管理 - 更多 - 反馈」附上机型与系统版本。
+Icon: https://wacljcr.github.io/mumu/icons/com.ntm.notifymanager.png
+Depiction: https://wacljcr.github.io/mumu/depictions/com.ntm.notifymanager.html
+SileoDepiction: https://wacljcr.github.io/mumu/depictions/com.ntm.notifymanager.json
+Filename: debs/com.ntm.notifymanager_2.3.60.deb
+Size: 264886
+MD5sum: 1f56a9f65b304f14d89e908cd85926e9
+SHA1: dbb10b26cf26649db2e26f7d9d40da572362d341
+SHA256: 63fefb25df6474b02695fc1c7184c34e3024547acc313584876b850cf9881b45
+
 Package: com.ntm.privacymanager
 Name: 隐私总开关
 Version: 1.1.0
